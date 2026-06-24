@@ -1,0 +1,51 @@
+version: "2"
+type: frontend
+tech_stack:
+  - TypeScript
+  - React
+  - Next.js
+  - Tailwind CSS
+routes:
+  - path: /
+    file: app/page.tsx
+    auth_required: false
+    description: Home page
+  - path: /about
+    file: app/about/page.tsx
+    auth_required: false
+    description: About page
+  - path: /contact
+    file: app/contact/page.tsx
+    auth_required: false
+    description: Contact form page
+  - path: /skills
+    file: app/skills/page.tsx
+    auth_required: false
+    description: Skills page
+  - path: /work
+    file: app/work/page.tsx
+    auth_required: false
+    description: Portfolio work page
+features:
+  - name: Navigation
+    description: Navigate between pages using the top header
+    files:
+      - app/components/Header.tsx
+    entry_route: /
+    user_interactions:
+      - Click on Home, Work, Skills, or Contact links in header
+    api_calls: []
+    auth_required: false
+  - name: Contact Form
+    description: Submit a contact message
+    files:
+      - app/contact/page.tsx
+    entry_route: /contact
+    user_interactions:
+      - Fill name input field
+      - Fill email input field
+      - Fill message textarea
+      - Click Send Message button
+    api_calls: []
+    auth_required: false
+known_limitations: []

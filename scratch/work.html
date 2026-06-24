@@ -1,0 +1,385 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Work | Shayak Maity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#131313",
+                    "tertiary-container": "#dad9d9",
+                    "surface-bright": "#3a3939",
+                    "error-container": "#93000a",
+                    "tertiary-fixed": "#e4e2e2",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-variant": "#353534",
+                    "surface-container": "#201f1f",
+                    "inverse-primary": "#006970",
+                    "secondary-container": "#474746",
+                    "inverse-surface": "#e5e2e1",
+                    "on-surface-variant": "#b9cacb",
+                    "primary-fixed-dim": "#00dbe9",
+                    "on-background": "#e5e2e1",
+                    "secondary-fixed": "#e5e2e1",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#353534",
+                    "on-primary-fixed": "#002022",
+                    "on-surface": "#e5e2e1",
+                    "outline-variant": "#3b494b",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-tertiary": "#303031",
+                    "surface-dim": "#131313",
+                    "on-secondary": "#313030",
+                    "primary-container": "#00f0ff",
+                    "on-primary-fixed-variant": "#004f54",
+                    "on-tertiary-container": "#5e5f5f",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "on-secondary-container": "#b7b5b4",
+                    "inverse-on-surface": "#313030",
+                    "tertiary": "#f7f5f5",
+                    "on-primary-container": "#006970",
+                    "on-error-container": "#ffdad6",
+                    "surface-tint": "#00dbe9",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#7df4ff",
+                    "primary": "#dbfcff",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-primary": "#00363a",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary": "#c8c6c5",
+                    "background": "#131313",
+                    "outline": "#849495"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-xl": ["Sora"],
+                    "body-md": ["Inter"],
+                    "code": ["Geist"],
+                    "headline-md": ["Sora"],
+                    "headline-lg": ["Sora"],
+                    "headline-xl-mobile": ["Sora"],
+                    "label-sm": ["Geist"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "code": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(26, 26, 26, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 240, 255, 0.4);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        .neon-glow:hover {
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);
+        }
+        .terminal-header {
+            background: rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .dot { height: 8px; width: 8px; border-radius: 50%; display: inline-block; }
+        .dot-red { background-color: #ff5f56; }
+        .dot-yellow { background-color: #ffbd2e; }
+        .dot-green { background-color: #27c93f; }
+        
+        .staggered-grid > div:nth-child(even) {
+            transform: translateY(40px);
+        }
+        @media (max-width: 768px) {
+            .staggered-grid > div:nth-child(even) {
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<!-- Top Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/10 h-20">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile h-full">
+<div class="font-headline-md text-headline-md font-bold text-primary">SM</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" href="#">Work</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-bold hover:opacity-80 transition-opacity active:scale-95 duration-200">
+                Resume
+            </button>
+</div>
+</nav>
+<main class="relative pt-40 pb-section-gap">
+<!-- Atmospheric Background Element -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[1024px] -z-10 pointer-events-none opacity-20">
+
+</div>
+<div class="max-w-[1200px] mx-auto px-margin-mobile">
+<!-- Hero Header -->
+<header class="mb-24 max-w-2xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-12 h-[1px] bg-primary-container"></span>
+<span class="font-code text-label-sm uppercase tracking-widest text-primary-container">Engineering Portfolio</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl md:font-headline-xl md:text-headline-xl text-primary mb-6">
+                    Selected <br><span class="text-on-surface">Architectures.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    A collection of high-performance systems, intelligent algorithms, and digital environments built at the intersection of logic and precision.
+                </p>
+</header>
+<!-- Projects Bento/Staggered Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter staggered-grid">
+<!-- Project 1: AI/ML Focus -->
+<div class="glass-card overflow-hidden" style="opacity: 1; transform: translateY(0px); transition: 0.8s cubic-bezier(0.23, 1, 0.32, 1);">
+<div class="terminal-header px-4 py-3 flex items-center justify-between">
+<div class="flex gap-2">
+<span class="dot dot-red"></span>
+<span class="dot dot-yellow"></span>
+<span class="dot dot-green"></span>
+</div>
+<span class="font-code text-label-sm text-on-surface-variant opacity-60">neural_engine.v3</span>
+</div>
+<div class="relative h-64 overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sleek, high-tech 3D visualization of a neural network with glowing blue nodes and intricate connections against a dark, minimalist background. The style is hyper-polished and scientific, with soft bokeh effects and a slight cyan inner glow, representing advanced software engineering and artificial intelligence architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEqWq-2eUIyMomdsOmE1ojW_xf5Gh2bvtBcDTM7P0XfG_aJ25ZM0H_wJEE9YDFCyWnOLCoMzEGo1aT-wj96v3_73FwN1_8267KzFWKuzUIE3zLCrN_BZvWVRM6Ra6HGmHHFVflh6HzHRT3CsdqB0UHQO0toyr8BCAERMiDPeYLBS4TxbWtP6Xt8YcC64yWRJCmgkQTSJXpAlsgOqY1xV1yE4EZLBGP0Yo-Vp8S8n9qahkzQf9EgDPBEu20ADv11uMFSIIUdIxaJ94">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-primary border border-white/10">AI/ML</span>
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-on-surface-variant border border-white/10">PyTorch</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Cognitive Flow Engine</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            A real-time predictive analysis engine capable of processing 10k+ concurrent streams with latency under 50ms. Designed for high-frequency trading simulations.
+                        </p>
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-2 group text-primary font-bold">
+<span class="">View System</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<span class="font-code text-label-sm text-on-surface-variant/40">01 / 2024</span>
+</div>
+</div>
+</div>
+<!-- Project 2: Web Systems -->
+<div class="glass-card overflow-hidden" style="opacity: 1; transform: translateY(0px); transition: 0.8s cubic-bezier(0.23, 1, 0.32, 1) 0.1s; --mouse-x: 78px; --mouse-y: 7.71875px; background-image: none;">
+<div class="terminal-header px-4 py-3 flex items-center justify-between">
+<div class="flex gap-2">
+<span class="dot dot-red"></span>
+<span class="dot dot-yellow"></span>
+<span class="dot dot-green"></span>
+</div>
+<span class="font-code text-label-sm text-on-surface-variant opacity-60">distributed_cloud.sh</span>
+</div>
+<div class="relative h-64 overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist architectural render of a cloud data center represented by floating glass cubes and glowing fiber optic lines. The scene is set in a void with a dark background and a subtle electric cyan light source from above. The aesthetic is ultra-clean and high-tech, emphasizing structural clarity and distributed system design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn9rYk8nVUJldGxAwLlLNxvlkoQBqvWz6xTJ4uVlr7eTA9bwSvulVMSft58BpHWfhT3l0lm7opYa4Z_2khnZ-aqz_yNFkZKM2KeFcLpAq0X9tJjoMADwg5MBQ8d9eIetudY0XSzsRa0koMaa6CgxlQh_6mDkY8BImKb4ijBx12uUsfsowPKuKTGFnFZTa47obnLohpe_2pf2EcxQPNwBhquktxlrQtGqnVHXTejfYFeR5MwKRZh4Oe93VS3rFDhQpnYv5t6aCEb3E">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-primary border border-white/10">Infrastructure</span>
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-on-surface-variant border border-white/10">Go</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Nexus Mesh Network</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            Implementing a decentralized container orchestration layer that optimizes server load through genetic algorithms. Reduced overhead by 24% in production trials.
+                        </p>
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-2 group text-primary font-bold">
+<span class="">Technical Brief</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<span class="font-code text-label-sm text-on-surface-variant/40">11 / 2023</span>
+</div>
+</div>
+</div>
+<!-- Project 3: Visual Logic -->
+<div class="glass-card overflow-hidden" style="opacity: 1; transform: translateY(0px); transition: 0.8s cubic-bezier(0.23, 1, 0.32, 1) 0.2s;">
+<div class="terminal-header px-4 py-3 flex items-center justify-between">
+<div class="flex gap-2">
+<span class="dot dot-red"></span>
+<span class="dot dot-yellow"></span>
+<span class="dot dot-green"></span>
+</div>
+<span class="font-code text-label-sm text-on-surface-variant opacity-60">rendering_pipeline.cpp</span>
+</div>
+<div class="relative h-64 overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sophisticated abstract visual of light refraction through geometric glass prisms. Rainbow-like light splits are captured in a dark, high-contrast environment. The image uses sharp lines, deep shadows, and subtle grain to evoke the precision of graphics programming and mathematical logic within a modern software context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSbfnX6wm-e3p5SVpwh1X5xyVU9slJUGNvsVdDRm0S-JaXQGIMAjgNUIazTymYlbLQjEDMYiqU6-qcNArdr9MIyQDD9bqEgE6iqQU9rUgRUdnXUk1jc29oM6qhHo0Y9FE4JYhfK3WbqyR_AnGfCIZybfP-jMHehNay_oPfoy9VntSHxjPD5q3V3mYPBHIx59vbYuhkAdxaEE4wDKJcgjZQGtNSm4mv7sGYC13lDX7nd-qbx5zIC7qbWNWVgD1KsaGUMC7dE1HGsis">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-primary border border-white/10">Graphics</span>
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-on-surface-variant border border-white/10">C++</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Prism Ray Tracer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            Custom ray-tracing engine built from scratch to explore light path optimization and photon mapping. Features a modular plug-in system for material shaders.
+                        </p>
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-2 group text-primary font-bold">
+<span class="">Explore Code</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<span class="font-code text-label-sm text-on-surface-variant/40">08 / 2023</span>
+</div>
+</div>
+</div>
+<!-- Project 4: Full Stack -->
+<div class="glass-card overflow-hidden" style="opacity: 1; transform: translateY(0px); transition: 0.8s cubic-bezier(0.23, 1, 0.32, 1) 0.3s;">
+<div class="terminal-header px-4 py-3 flex items-center justify-between">
+<div class="flex gap-2">
+<span class="dot dot-red"></span>
+<span class="dot dot-yellow"></span>
+<span class="dot dot-green"></span>
+</div>
+<span class="font-code text-label-sm text-on-surface-variant opacity-60">api_gateway.js</span>
+</div>
+<div class="relative h-64 overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An elegant, minimalist UI dashboard mockup featuring translucent dark cards, vibrant data visualizations in electric cyan and white, and clean sans-serif typography. The layout is balanced with generous whitespace, set against a background of dark granite textures, reflecting a premium SaaS or fintech interface for a software engineer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3o9evNDl9Fa7NX_XIwr_HYUhh-9ZdgBXdv94oeeCiefEzhwT2uF-811IxJwmtAvabxki_OuKlEfD5vrEdIZH6ghhZT9LErEkv3W0FdlYxLNQqPBdQt9S4gYGy8tCi6SILEXHR0jcMqKa2K9DiMNBlZ00JrBYikVdqvzF-6bu_cfZMQ6LdUSbjV3cUFofFW4LbYe5-MvJPkgBX1xeb2naNafyfe4mRsPStoctYzqHJ-rUZQ22qVl7YYBw1FTDxXM7MshE6spzyB_w">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-primary border border-white/10">Full Stack</span>
+<span class="px-3 py-1 bg-surface-container-highest/80 backdrop-blur-md font-code text-label-sm text-on-surface-variant border border-white/10">Next.js</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Aether Dashboard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            A high-fidelity monitoring platform for IoT sensor arrays. Utilizes WebSockets for real-time telemetry and a customized D3.js visualization layer.
+                        </p>
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-2 group text-primary font-bold">
+<span class="">Live Demo</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<span class="font-code text-label-sm text-on-surface-variant/40">05 / 2023</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Experience Callout -->
+<section class="mt-40 glass-card p-12 text-center relative overflow-hidden" style="opacity: 1; transform: translateY(0px); transition: 0.8s cubic-bezier(0.23, 1, 0.32, 1) 0.4s; --mouse-x: 696px; --mouse-y: 215.78125px; background-image: none;">
+<div class="absolute inset-0 -z-10 opacity-30">
+
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Seeking technical synergy?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto mb-10">
+                    I'm currently open to new challenges in systems engineering, AI research, and high-performance web architecture.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 font-bold text-headline-md hover:opacity-90 neon-glow transition-all active:scale-95">
+                        Start a Project
+                    </button>
+<button class="border border-white/20 hover:border-primary/40 px-10 py-4 font-bold text-headline-md transition-colors active:scale-95">
+                        Download CV
+                    </button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap border-t border-white/10 bg-surface">
+<div class="flex flex-col items-center gap-8 max-w-[1200px] mx-auto px-margin-mobile text-center">
+<div class="font-headline-md text-headline-md text-primary">SM</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Email</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant/60">
+                © 2026 Shayak Maity. Built with high-tech precision.
+            </p>
+</div>
+</footer>
+<script>
+        // Smooth scroll reveal for project cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = entry.target.classList.contains('staggered-grid-child-even') 
+                        ? 'translateY(40px)' 
+                        : 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = `all 0.8s cubic-bezier(0.23, 1, 0.32, 1) ${index * 0.1}s`;
+            observer.observe(card);
+        });
+
+        // Mouse move light effect for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+                
+                // Dynamic border glow effect could be added here
+                card.style.backgroundImage = `radial-gradient(600px circle at ${x}px ${y}px, rgba(0, 240, 255, 0.05), transparent 40%)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.backgroundImage = 'none';
+            });
+        });
+    </script>
+
+
+</body></html>

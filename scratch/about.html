@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About &amp; Skills | Shayak Maity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;family=Inter:wght@400;500&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#131313",
+                    "tertiary-container": "#dad9d9",
+                    "surface-bright": "#3a3939",
+                    "error-container": "#93000a",
+                    "tertiary-fixed": "#e4e2e2",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-variant": "#353534",
+                    "surface-container": "#201f1f",
+                    "inverse-primary": "#006970",
+                    "secondary-container": "#474746",
+                    "inverse-surface": "#e5e2e1",
+                    "on-surface-variant": "#b9cacb",
+                    "primary-fixed-dim": "#00dbe9",
+                    "on-background": "#e5e2e1",
+                    "secondary-fixed": "#e5e2e1",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#353534",
+                    "on-primary-fixed": "#002022",
+                    "on-surface": "#e5e2e1",
+                    "outline-variant": "#3b494b",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-tertiary": "#303031",
+                    "surface-dim": "#131313",
+                    "on-secondary": "#313030",
+                    "primary-container": "#00f0ff",
+                    "on-primary-fixed-variant": "#004f54",
+                    "on-tertiary-container": "#5e5f5f",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "on-secondary-container": "#b7b5b4",
+                    "inverse-on-surface": "#313030",
+                    "tertiary": "#f7f5f5",
+                    "on-primary-container": "#006970",
+                    "on-error-container": "#ffdad6",
+                    "surface-tint": "#00dbe9",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#7df4ff",
+                    "primary": "#dbfcff",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-primary": "#00363a",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary": "#c8c6c5",
+                    "background": "#131313",
+                    "outline": "#849495"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-xl": ["Sora"],
+                    "body-md": ["Inter"],
+                    "code": ["Geist Mono"],
+                    "headline-md": ["Sora"],
+                    "headline-lg": ["Sora"],
+                    "headline-xl-mobile": ["Sora"],
+                    "label-sm": ["Geist Mono"],
+                    "body-lg": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(26, 26, 26, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 240, 255, 0.3);
+            background: rgba(32, 31, 31, 0.6);
+            transform: translateY(-4px);
+        }
+        .neon-glow:hover {
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);
+        }
+        .terminal-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+        .animate-pulse-slow {
+            animation: pulse-slow 4s infinite ease-in-out;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container font-body-md overflow-x-hidden">
+<!-- Background Environment -->
+<div class="fixed inset-0 z-[-1] overflow-hidden pointer-events-none">
+
+<div class="absolute top-[-10%] right-[-5%] w-[40%] h-[40%] rounded-full bg-primary/10 blur-[120px] animate-pulse-slow"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[40%] h-[40%] rounded-full bg-on-primary-container/10 blur-[120px] animate-pulse-slow"></div>
+</div>
+<!-- Navigation (TopNavBar Shared Component) -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/10">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile h-20">
+<div class="font-headline-md text-headline-md font-bold text-primary">SM</div>
+<div class="hidden md:flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Work</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" href="#">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-bold hover:opacity-80 transition-opacity active:scale-95 duration-200">Resume</button>
+</div>
+</nav>
+<main class="relative pt-32 pb-section-gap">
+<div class="max-w-[1200px] mx-auto px-margin-mobile">
+<!-- Hero Bio Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap">
+<div class="md:col-span-7 flex flex-col justify-center">
+<span class="font-code text-label-sm text-primary-container mb-4 tracking-widest">ABOUT THE ARCHITECT</span>
+<h1 class="font-headline-xl text-headline-xl md:text-headline-xl mb-8 leading-[1.1]">Engineering <br/><span class="text-outline">Intelligence.</span></h1>
+<div class="space-y-6 max-w-xl">
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+                            I am Shayak Maity, a Software Engineer dedicated to bridging the gap between raw data and intelligent execution. My work centers on building systems that don't just process information, but understand it.
+                        </p>
+<p class="text-body-md font-body-md text-on-surface-variant/80">
+                            With a focus on high-performance architecture and modern AI integration, I craft digital ecosystems that are as resilient as they are efficient. I believe in code that is clean, logic that is nature-inspired, and user experiences that feel invisible.
+                        </p>
+</div>
+</div>
+<div class="md:col-span-5 relative mt-12 md:mt-0">
+<div class="glass-card rounded-xl p-2 rotate-2 hover:rotate-0 transition-transform duration-500 overflow-hidden aspect-square">
+<div class="w-full h-full rounded-lg bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale contrast-125 opacity-80" data-alt="A cinematic, high-contrast black and white portrait of a modern software engineer in a high-tech studio environment. Soft cyan neon highlights reflect off the architectural lines of the background. The mood is analytical and visionary, with a focus on professional sophistication and clean, minimalist digital aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWLPwN7MAhP1Uw7FOTjEdGFLQ0KgVEJTlm8-4_gyEfq-brw169lBS4M0LpwM2IecW-uYEMjTC8BA40_P2EIhNohGJkRap3oLal3UOcdo3UyrfR7d0oWPYeBuiCUeMci27JJIcGLK5x8Pa8mOzOa3l2lfOEdg55QeiConhqB6hBWEZyNw7KQCPQKpGEGR8-BqVzX19-qsuy4jcOLM_PAO5n884_Js-UhrGEH0Zz1UgJ8KBtD76jWqDBb1NL2UHWLvDQbsENkFTdCO8"/>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-6 -right-6 w-32 h-32 border-r-2 border-b-2 border-primary/20 rounded-br-3xl pointer-events-none"></div>
+</div>
+</section>
+<!-- Skills Bento Grid -->
+<section class="mb-section-gap">
+<div class="flex items-end justify-between mb-12">
+<div>
+<span class="font-code text-label-sm text-primary-container mb-2 block">TECHNICAL STACK</span>
+<h2 class="font-headline-lg text-headline-lg">Skill Matrix</h2>
+</div>
+<div class="hidden md:block h-[1px] flex-grow mx-12 bg-white/10 mb-3"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Core Engineering -->
+<div class="glass-card p-8 rounded-xl md:row-span-2">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-3xl">developer_board</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Core Engineering</h3>
+</div>
+<ul class="space-y-6">
+<li class="group">
+<div class="flex justify-between mb-2">
+<span class="font-body-md font-medium">System Architecture</span>
+<span class="font-code text-label-sm text-on-surface-variant">95%</span>
+</div>
+<div class="h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[95%] group-hover:scale-x-105 transition-transform origin-left duration-500"></div>
+</div>
+</li>
+<li class="group">
+<div class="flex justify-between mb-2">
+<span class="font-body-md font-medium">Distributed Systems</span>
+<span class="font-code text-label-sm text-on-surface-variant">88%</span>
+</div>
+<div class="h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[88%] group-hover:scale-x-105 transition-transform origin-left duration-500"></div>
+</div>
+</li>
+<li class="group">
+<div class="flex justify-between mb-2">
+<span class="font-body-md font-medium">DevOps &amp; CI/CD</span>
+<span class="font-code text-label-sm text-on-surface-variant">90%</span>
+</div>
+<div class="h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[90%] group-hover:scale-x-105 transition-transform origin-left duration-500"></div>
+</div>
+</li>
+</ul>
+<div class="mt-12 pt-8 border-t border-white/5">
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 glass-card text-label-sm font-code text-primary rounded-full">Python</span>
+<span class="px-3 py-1 glass-card text-label-sm font-code text-primary rounded-full">Go</span>
+<span class="px-3 py-1 glass-card text-label-sm font-code text-primary rounded-full">Rust</span>
+<span class="px-3 py-1 glass-card text-label-sm font-code text-primary rounded-full">Docker</span>
+<span class="px-3 py-1 glass-card text-label-sm font-code text-primary rounded-full">Kubernetes</span>
+</div>
+</div>
+</div>
+<!-- AI & Automation -->
+<div class="glass-card p-8 rounded-xl md:col-span-2">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-md text-headline-md">AI &amp; Automation</h3>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<p class="text-body-md text-on-surface-variant">
+                                Designing autonomous agents and predictive models that streamline complex workflows. Specialized in NLP and LLM orchestration.
+                            </p>
+<div class="flex flex-wrap gap-3 content-start">
+<div class="flex items-center gap-2 px-4 py-2 bg-surface-container rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-primary-container scale-75">auto_awesome</span>
+<span class="font-body-md">MLOps</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-surface-container rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-primary-container scale-75">link</span>
+<span class="font-body-md">LangChain</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-surface-container rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-primary-container scale-75">data_object</span>
+<span class="font-body-md">PyTorch</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-surface-container rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-primary-container scale-75">hub</span>
+<span class="font-body-md">Neural Nets</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Web Technologies -->
+<div class="glass-card p-8 rounded-xl">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-3xl">language</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Web Tech</h3>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 rounded-lg bg-white/5">
+<span class="font-body-md">Next.js / React</span>
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-white/5">
+<span class="font-body-md">TypeScript</span>
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-white/5">
+<span class="font-body-md">Tailwind CSS</span>
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+</div>
+</div>
+</div>
+<!-- Domain Expertise -->
+<div class="glass-card p-8 rounded-xl bg-primary-container/5 border-primary-container/20">
+<h3 class="font-headline-md text-headline-md mb-4 text-primary">Domain Expertise</h3>
+<div class="space-y-2">
+<div class="flex items-start gap-3">
+<span class="text-primary mt-1">/</span>
+<p class="text-body-md font-medium">FinTech Systems</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="text-primary mt-1">/</span>
+<p class="text-body-md font-medium">SaaS Infrastructure</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="text-primary mt-1">/</span>
+<p class="text-body-md font-medium">Real-time Analytics</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience / Terminal Snippet -->
+<section class="mb-section-gap">
+<div class="max-w-4xl mx-auto">
+<div class="bg-surface-container-highest rounded-t-xl px-4 py-3 flex items-center gap-2 border-x border-t border-white/10">
+<div class="terminal-dot bg-error"></div>
+<div class="terminal-dot bg-tertiary-container"></div>
+<div class="terminal-dot bg-primary-container"></div>
+<span class="font-code text-label-sm ml-4 opacity-40">shmaity --status</span>
+</div>
+<div class="glass-card rounded-b-xl p-8 border-t-0 font-code text-body-md leading-relaxed text-on-surface-variant">
+<p class="mb-4"><span class="text-primary-container">$</span> cat profile.json</p>
+<div class="pl-6 space-y-1">
+<p><span class="text-primary">{</span></p>
+<p class="pl-4">"role": <span class="text-secondary">"Senior Software Engineer"</span>,</p>
+<p class="pl-4">"focus": <span class="text-secondary">["AI Integration", "Cloud Architecture"]</span>,</p>
+<p class="pl-4">"experience": <span class="text-secondary">"8+ Years of Crafting Performance"</span>,</p>
+<p class="pl-4">"philosophy": <span class="text-secondary">"Code is temporary, Logic is eternal"</span>,</p>
+<p class="pl-4">"current_status": <span class="text-primary-container">"Seeking high-impact challenges"</span></p>
+<p><span class="text-primary">}</span></p>
+</div>
+<p class="mt-8"><span class="text-primary-container">$</span> <span class="animate-pulse">_</span></p>
+</div>
+</div>
+</section>
+<!-- Bottom CTA Section -->
+<section class="text-center">
+<h3 class="font-headline-lg text-headline-lg mb-8">Ready to evolve your stack?</h3>
+<div class="flex flex-col md:flex-row justify-center gap-4">
+<a class="px-8 py-4 bg-primary-container text-on-primary-container rounded-lg font-bold neon-glow transition-all active:scale-95" href="#">Initiate Discussion</a>
+<a class="px-8 py-4 border border-white/20 rounded-lg font-bold hover:bg-white/5 transition-colors" href="#">Download Portolio.pdf</a>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-surface border-t border-white/10 w-full py-section-gap">
+<div class="flex flex-col items-center gap-8 max-w-[1200px] mx-auto px-margin-mobile text-center">
+<div class="font-headline-md text-headline-md text-primary font-bold">SM</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Email</a>
+</div>
+<p class="text-on-surface-variant/60 font-body-md text-body-md max-w-md">
+                © 2024 Shayak Maity. Built with high-tech precision. All rights reserved. Logic-driven and nature-inspired.
+            </p>
+</div>
+</footer>
+<script>
+        // Smooth reveal on scroll interaction
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(20px)";
+            el.style.transition = "all 0.6s cubic-bezier(0.22, 1, 0.36, 1)";
+            observer.observe(el);
+        });
+
+        // Mouse move parallax effect for hero
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.glass-card');
+            const x = (window.innerWidth / 2 - e.pageX) / 50;
+            const y = (window.innerHeight / 2 - e.pageY) / 50;
+            
+            cards.forEach(card => {
+                if (card.parentElement.classList.contains('md:col-span-5')) {
+                    card.style.transform = `rotate(${x/10}deg) translate(${x}px, ${y}px)`;
+                }
+            });
+        });
+    </script>
+</body></html>

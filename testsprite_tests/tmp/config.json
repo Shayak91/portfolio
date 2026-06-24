@@ -1,0 +1,17 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:3000",
+  "executionArgs": {
+    "projectName": "portfolio",
+    "projectPath": "s:/portfolio",
+    "testIds": [],
+    "additionalInstruction": "",
+    "serverMode": "development",
+    "envs": {
+      "API_KEY": "sk-user-oO0QGrEnP9XwLI63xUm-4Gx_Ov8VXaiqkEBucBiAzxkXk7jEsJ3d-K0OkLIT-_QuWfmhyv0gyRfN3hlL2yStjhWeL6Fe0DgxYlHkoBkEfAKaMhIbn1OFaixc53A9zuie6Z8"
+    }
+  },
+  "serverPort": 59207
+}

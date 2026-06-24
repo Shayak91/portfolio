@@ -1,0 +1,163 @@
+[
+  {
+    "id": "TC001",
+    "title": "Browse all main pages from the homepage",
+    "description": "This verifies that a visitor can use the header from the homepage to move between Home, About, Work, Skills, and Contact and see each page load correctly.",
+    "category": "Navigation",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the About page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the About page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Work page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Work page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Skills page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Skills page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Contact page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Contact page content is displayed"
+      }
+    ],
+    "priority": "High"
+  },
+  {
+    "id": "TC002",
+    "title": "Return to the homepage from an inner page",
+    "description": "This verifies that a user can start on About and use the header to return to the homepage and continue browsing.",
+    "category": "Navigation",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /about"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the homepage"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the homepage content is displayed"
+      }
+    ],
+    "priority": "High"
+  },
+  {
+    "id": "TC003",
+    "title": "Continue browsing from the Work page",
+    "description": "This verifies that a user landing on Work can use the header to navigate to the other main portfolio pages without losing access to the site.",
+    "category": "Navigation",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /work"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the About page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the About page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Skills page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Skills page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Contact page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Contact page content is displayed"
+      }
+    ],
+    "priority": "High"
+  },
+  {
+    "id": "TC004",
+    "title": "Continue browsing from the Skills page",
+    "description": "This verifies that a user landing on Skills can use the header to move to the other main pages and confirm routing still works.",
+    "category": "Navigation",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /skills"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Work page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Work page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the About page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the About page content is displayed"
+      }
+    ],
+    "priority": "High"
+  },
+  {
+    "id": "TC005",
+    "title": "Continue browsing from the Contact page",
+    "description": "This verifies that a user landing on Contact can use the header to return to the portfolio pages and keep browsing normally.",
+    "category": "Navigation",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /contact"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the Skills page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Skills page content is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Click the link to view the homepage"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the homepage content is displayed"
+      }
+    ],
+    "priority": "High"
+  }
+]
